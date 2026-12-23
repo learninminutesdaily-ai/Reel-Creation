@@ -1,7 +1,7 @@
 name: Daily Reel
 on:
   schedule:
-    - cron: "30 10 * * *"   # 4:00 PM India time
+    - cron: "30 3 * * *"   # 9:00 AM India time
   workflow_dispatch:
     inputs:
       publish:

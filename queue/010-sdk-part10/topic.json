@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 10: Configuration Migration, VPK Packages and Deployment. Learn how to package configuration, import it, validate dependencies, and deploy changes safely. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #vpk #configurationmigration #learninminutes",
+  "lines": [
+    "In Part Ten, Rahul and Meera explore how Vault configuration can be migrated between environments using configuration migration packages.",
+    "Configuration Migration Packages help transfer configuration changes from a source Vault to a target Vault in a controlled process.",
+    "In the source environment, developers create an Outbound Package and select the configuration components to migrate.",
+    "The generated VPK package contains configuration definitions and package information used during migration.",
+    "MDL files describe component configuration, while dependency information helps identify related configuration requirements.",
+    "In the target Vault, the package is imported through the supported Inbound Package workflow.",
+    "Package validation checks deployment readiness and helps identify missing dependencies or configuration problems.",
+    "Review the deployment plan, component changes, and validation results before confirming the deployment.",
+    "After deployment, verify the intended components, fields, and configuration settings in the target Vault.",
+    "That's the foundation of safe configuration migration. Build carefully, package correctly, validate dependencies, deploy, and verify."
+  ]
+}

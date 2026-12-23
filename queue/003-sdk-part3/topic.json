@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 3: Object and Objecttype Structure. Learn component definitions, attributes, fields, hierarchy, and MDL syntax. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #object #metadata #learninminutes",
+  "lines": [
+    "In Part Three, Rahul and Meera explore how Objects and Object Types are represented through MDL configuration.",
+    "An MDL component definition identifies the component that Vault will create, recreate, alter, or manage.",
+    "The Object component represents the main business data structure and its configured properties.",
+    "Object attributes describe configuration settings such as labels and other supported component properties.",
+    "Fields are configured as related components or subcomponents according to the supported Object structure.",
+    "Object Type definitions describe the supported configuration of specific categories within an Object.",
+    "Component attributes and subcomponents work together to create a structured configuration hierarchy.",
+    "Parent components and child components must follow the documented MDL syntax and naming rules.",
+    "MDL commands operate on component definitions, so understanding the structure helps developers manage configuration correctly.",
+    "That's the foundation of Object and Object Type MDL structure. Next, let's understand Field components and their attributes."
+  ]
+}

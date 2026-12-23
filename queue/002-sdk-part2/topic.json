@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 2: Object Types and Configuration. Understand Objects, Object Types, fields, and how records are organized. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #objecttypes #vaultconfiguration #learninminutes",
+  "lines": [
+    "In Part Two, Rahul and Meera explore Object Types and how they organize records in Veeva Vault.",
+    "An Object represents a business data structure, such as a customer, product, or document-related record.",
+    "An Object Type defines a specific category of records within a configured Vault Object.",
+    "Different Object Types can share common fields while also supporting fields specific to their own configuration.",
+    "Object Type configuration helps organize business records according to their purpose and requirements.",
+    "Before using Object Types, developers must understand how they are enabled and configured for the Object.",
+    "A base Object Type provides a foundation for the supported type hierarchy and shared configuration.",
+    "Fields can be assigned and configured to define the information stored by a particular Object Type.",
+    "Required settings and default values help control how records are created and how their data is populated.",
+    "That's how Object Types organize Vault data. Next, let's explore the MDL structure behind Objects and Object Types."
+  ]
+}

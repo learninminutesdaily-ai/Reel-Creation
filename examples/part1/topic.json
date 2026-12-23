@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault API, Part 1: Introduction & Architecture ⚡\nSave this and follow for Part 2.\n#VeevaVault #VeevaVaultAPI #RESTAPI #LifeSciencesTech #LearnInMinutes",
+  "lines": [
+    "Want to learn the Veeva Vault API? This is part one: introduction and architecture.",
+    "It is a RESTful API. Requests travel over HTTPS, and responses come back as JSON.",
+    "Your client app calls the API gateway, which reaches the Vault core, where metadata and documents live.",
+    "Every URL has your Vault domain, the API version, and the resource you want.",
+    "Use GET to read, POST to create, PUT to update, and DELETE to remove.",
+    "A successful call returns a response status of success, along with your data.",
+    "Versioning keeps your integrations stable, because each call targets a specific API version.",
+    "Watch your rate limits. Burst protection keeps traffic flowing smoothly.",
+    "Important: HTTP two hundred does not always mean success. Always check the response status.",
+    "RESTful, JSON, versioned and scalable. That's the Veeva Vault API. Save this, and follow for part two!"
+  ]
+}

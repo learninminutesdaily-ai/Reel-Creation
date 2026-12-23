@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 5: Picklists and Picklist Entries. Learn how controlled values improve data consistency in Vault. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #picklists #dataquality #learninminutes",
+  "lines": [
+    "In Part Five, Rahul and Meera explore Picklist components and how they provide controlled values in Vault.",
+    "A Picklist defines a collection of predefined values that users can select instead of entering free text.",
+    "The Picklist component identifies the configured list and its supported properties.",
+    "Picklist Entries represent the individual choices available within the list.",
+    "Each entry can have a stored value and a user-friendly label according to the supported configuration.",
+    "A field can reference a Picklist so users can select from its configured values.",
+    "For example, a Color Picklist could provide Red, Blue, and Green as controlled choices.",
+    "Consistent Picklist values help improve data quality, reporting, and business process consistency.",
+    "MDL lets developers manage Picklist definitions and entries using the supported component structure and commands.",
+    "That's how Picklists help control Vault data. Next, let's explore component relationships and metadata structure."
+  ]
+}

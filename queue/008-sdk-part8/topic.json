@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 8: MDL Scripts and Vault API Execution. Learn how to submit scripts, execute configuration changes, and inspect API responses. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #vaultapi #automation #learninminutes",
+  "lines": [
+    "In Part Eight, Rahul and Meera explore how MDL scripts can be executed through the Vault API.",
+    "An MDL script contains configuration instructions that tell Vault how to manage supported components.",
+    "The Execute MDL Script API provides a way to submit MDL configuration instructions through an API request.",
+    "The synchronous execution endpoint is POST slash api slash mdl slash execute, using the documented request format.",
+    "The request must include the required authorization and content headers, with the MDL script supplied in the request body.",
+    "A RECREATE Picklist definition can demonstrate how a script creates or updates a configured Picklist.",
+    "The API response provides an overall status and execution details for the submitted MDL script.",
+    "Developers should review warnings, failures, exceptions, and affected components instead of checking only the success status.",
+    "For supported large operations, asynchronous execution allows a job to be submitted and its results retrieved later.",
+    "That's the foundation of MDL API automation. Next, let's explore dependencies and deployment planning."
+  ]
+}

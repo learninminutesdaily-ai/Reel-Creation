@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 9: Component Dependencies and Deployment Planning. Learn how to identify dependencies, organize configuration changes, and validate deployment readiness. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #dependencies #deployment #learninminutes",
+  "lines": [
+    "In Part Nine, Rahul and Meera explore component dependencies and why they matter during Vault configuration deployment.",
+    "A component dependency exists when one configuration component relies on another component to work correctly.",
+    "For example, an Object Field may reference a Picklist, so the required Picklist configuration must be available.",
+    "References between components create relationships that developers need to understand before migrating configuration.",
+    "A dependency map helps developers identify parent components, referenced components, and required configuration elements.",
+    "Before deployment, check whether the required dependencies are included in the package or already exist in the target Vault.",
+    "Missing components or incompatible configuration can cause validation errors or deployment problems.",
+    "Organizing changes in a planned sequence can help reduce dependency issues during configuration migration.",
+    "Validate the package and review warnings or errors before deploying changes to the target environment.",
+    "That's the foundation of dependency planning. Next, let's explore configuration migration packages and deployment."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 6: Component Relationships and Metadata Structure. Understand parent components, subcomponents, references, and configuration dependencies. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #metadata #componentrelationships #learninminutes",
+  "lines": [
+    "In Part Six, Rahul and Meera explore how Vault configuration components relate to each other.",
+    "A component type defines the kind of configuration, while a component instance identifies a specific configured element.",
+    "Some components contain subcomponents that define additional configuration details within the parent component.",
+    "For example, an Object can contain configured Fields that describe the information stored in its records.",
+    "Component references connect related configuration elements and help define how they work together.",
+    "Component names and identifiers help Vault recognize the correct configuration elements and their relationships.",
+    "Metadata components define Vault configuration, while supported code components can extend platform behavior.",
+    "The MDL hierarchy shows how parent components and their child elements fit together in a structured definition.",
+    "Developers can inspect existing component configuration and retrieve its MDL representation through supported tools and APIs.",
+    "That's the foundation of component relationships. Next, let's learn the MDL commands used to manage configuration."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 7: Commands and Configuration Operations. Understand CREATE, RECREATE, ALTER, RENAME, and DROP commands. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #configuration #vaultapi #learninminutes",
+  "lines": [
+    "In Part Seven, Rahul and Meera explore the major MDL commands used to manage Vault configuration.",
+    "CREATE is used to create a new component when the required definition and command syntax are supported.",
+    "RECREATE creates a component if it does not exist or updates it to match the supplied definition.",
+    "ALTER changes supported properties or subcomponents of an existing configuration component.",
+    "ALTER operations can include supported actions such as ADD, MODIFY, RENAME, or DROP on subcomponents.",
+    "RENAME changes the name of a component when the command and component type support that operation.",
+    "DROP removes a component and may also remove associated subcomponents, so always understand its impact.",
+    "MDL scripts can be executed through supported Vault tools and the MDL Execute API.",
+    "Always review execution results, dependencies, warnings, and potentially destructive changes before proceeding.",
+    "That's the foundation of MDL commands. Next, let's explore script execution and API automation."
+  ]
+}

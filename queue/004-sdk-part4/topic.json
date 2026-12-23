@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 4: Field Components and Attributes. Learn field names, data types, labels, required settings, and configuration rules. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #mdl #fields #vaultconfiguration #learninminutes",
+  "lines": [
+    "In Part Four, Rahul and Meera explore Field components and the attributes that define Vault data fields.",
+    "A Field component defines an individual piece of information that can be stored within a configured Object.",
+    "Each field has a label for users and a unique API name used in configuration and integration.",
+    "Field data types determine the kind of information the field can store, such as text, number, or date.",
+    "Field configuration can include required settings and other supported attributes that control its behavior.",
+    "Default values can help populate a field when a record is created, depending on the field configuration.",
+    "Field attributes must follow the rules and supported values for the particular field type.",
+    "Length restrictions, validation settings, and other configuration options depend on the selected data type and platform rules.",
+    "Object Fields and Object Type-specific field configuration serve different purposes, so understand their supported relationship.",
+    "That's the foundation of Field components. Next, let's explore Picklists and Picklist Entries."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 16: Supported Components and Command Restrictions. Learn why MDL operations depend on component support. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #vaultadmin #technicallearning #learninminutes",
+  "lines": [
+    "Welcome to Part 16 of the Veeva Vault MDL learning series. Today, let's understand supported components and command restrictions.",
+    "MDL supports configuration operations for specific Vault component types, but support is not identical for every component.",
+    "CREATE is used to create a new component when the component type supports that operation.",
+    "RECREATE is used to create a component when it is missing or update an existing component using the supplied definition.",
+    "ALTER changes supported attributes or subcomponents of an existing component.",
+    "RENAME and DROP are also MDL commands, but their availability and restrictions depend on the component being modified.",
+    "ALTER may support operations such as adding, modifying, renaming, or dropping subcomponents when permitted.",
+    "Some components have special rules, protected attributes, or restrictions that prevent certain configuration changes.",
+    "Always check the official MDL documentation and component support details before selecting a command.",
+    "That's MDL command support and restrictions. Confirm the supported operation first, then test your script safely."
+  ]
+}

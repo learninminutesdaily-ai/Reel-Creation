@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 17: CREATE, RECREATE and RENAME Commands. Learn the key operations for managing configuration. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #mdlscripts #vaultconfiguration #learninminutes",
+  "lines": [
+    "Welcome to Part 17 of the Veeva Vault MDL learning series. Let's explore CREATE, RECREATE, and RENAME.",
+    "The CREATE command is used to define a new configuration component in Vault.",
+    "CREATE is useful when the component does not already exist and the required configuration is ready to be added.",
+    "RECREATE provides an upsert-style operation for supported components, creating the component if it is missing or updating it if it exists.",
+    "The RECREATE definition describes the intended configuration state for the component being managed.",
+    "Before using RECREATE, review the existing component because supplied configuration can change its current definition.",
+    "RENAME changes the name of a component when that component type and operation support renaming.",
+    "A rename may affect references or related configuration, so review dependencies and naming conflicts first.",
+    "Use the supported MDL syntax, execute the script in a controlled environment, and inspect the returned execution results.",
+    "That's CREATE, RECREATE, and RENAME. Choose the right command, review its impact, and verify the result."
+  ]
+}

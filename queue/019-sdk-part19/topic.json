@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 19: DROP Command and Safe Configuration Cleanup. Understand component deletion and dependency risks. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #dropcommand #vaultadmin #learninminutes",
+  "lines": [
+    "Welcome to Part 19 of the Veeva Vault MDL learning series. Let's understand the DROP command and safe cleanup.",
+    "DROP is an MDL command used to remove a configuration component when deletion is supported.",
+    "The DROP syntax identifies the component that you want to remove from the Vault configuration.",
+    "Dropping a component that contains related subcomponents may also affect its associated configuration structure.",
+    "Before deleting a component, identify any other components that reference it or depend on it.",
+    "Some configuration elements or object records may need to be cleaned up before the parent component can be dropped.",
+    "Deleting configuration can have a broad impact, so never treat DROP as a harmless update operation.",
+    "Review the existing definition, dependencies, and deletion requirements before running the command.",
+    "Execute the cleanup in a controlled environment and inspect the results to confirm the intended component was removed.",
+    "That's safe MDL cleanup. Check dependencies, understand the impact, and verify every destructive configuration change."
+  ]
+}

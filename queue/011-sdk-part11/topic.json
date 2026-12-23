@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 11: Configuration Migration Validation and Troubleshooting. Learn to identify deployment errors and resolve package issues. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #configurationmigration #troubleshooting #learninminutes",
+  "lines": [
+    "Welcome to Part 11 of the Veeva Vault MDL learning series. Let's understand migration validation and troubleshooting.",
+    "Before deploying a configuration package, validate it to identify potential problems in the target Vault.",
+    "Validation checks whether the package contents and configuration dependencies are suitable for deployment.",
+    "Missing components or unresolved dependencies can prevent a package from being deployed successfully.",
+    "The validation log helps administrators identify errors, warnings, and deployment-related issues.",
+    "A package can contain different statuses, including verified items, blocked items, and items with deployment warnings.",
+    "When an error occurs, review the affected component and understand which dependency or configuration is causing the problem.",
+    "Compare the source and target configurations to identify missing or conflicting components.",
+    "After correcting the configuration issue, validate the package again and follow the supported recovery or deployment process.",
+    "That's how migration validation and troubleshooting work. Always validate, investigate, correct, and verify before completing deployment."
+  ]
+}

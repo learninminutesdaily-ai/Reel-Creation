@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 14: Attributes and Configuration Properties. Understand component settings and supported MDL changes. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #configuration #vaultadmin #learninminutes",
+  "lines": [
+    "Welcome to Part 14 of the Veeva Vault MDL learning series. Today, we're exploring attributes and configuration properties.",
+    "Attributes describe configurable properties of a Vault component and help define how that component behaves.",
+    "A component name identifies the component, while its attributes describe supported configuration settings.",
+    "Different component types can support different attributes, so never assume every attribute works everywhere.",
+    "Attribute values must follow the syntax and accepted value formats documented for the specific component.",
+    "When reviewing MDL, identify the component first and then check which attributes are supported for it.",
+    "Some configuration changes can be made by modifying attributes through supported MDL commands.",
+    "Unsupported attributes or incorrect values may cause validation or execution errors.",
+    "Retrieve or review the existing component definition before making changes, then test the updated configuration in a safe environment.",
+    "That's how MDL attributes and configuration properties work. Always confirm component-specific rules before changing settings."
+  ]
+}

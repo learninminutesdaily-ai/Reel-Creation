@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 15: Component References and Configuration Relationships. Understand dependencies and component structure. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #metadata #vaultconfiguration #learninminutes",
+  "lines": [
+    "Welcome to Part 15 of the Veeva Vault MDL learning series. Let's explore component references and configuration relationships.",
+    "A Vault component represents a configurable platform element, such as an Object Type, Field, or Picklist.",
+    "Component types describe the category of configuration, while individual components represent specific configured elements.",
+    "Some components contain related subcomponents, creating a structured configuration hierarchy.",
+    "References connect one configuration component to another, allowing components to work together.",
+    "For example, an Object Type may use Fields, and a Field may reference a Picklist for its allowed values.",
+    "These relationships create dependencies that must be considered when creating, modifying, or deploying configuration.",
+    "A missing referenced component can cause validation problems or prevent a configuration change from working correctly.",
+    "Review component definitions and dependencies before making advanced MDL changes or moving configuration between Vaults.",
+    "That's component relationships and references. Understanding the configuration hierarchy helps you create reliable MDL scripts."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 18: ALTER Command and Configuration Updates. Learn how to modify existing components safely. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #altercommand #vaultconfiguration #learninminutes",
+  "lines": [
+    "Welcome to Part 18 of the Veeva Vault MDL learning series. Today, we're focusing on the ALTER command.",
+    "ALTER is used to change an existing Vault component when the requested modification is supported.",
+    "The ALTER command can update supported configuration attributes without recreating the entire component.",
+    "Some component types also allow ALTER operations on their subcomponents.",
+    "Supported subcomponent operations may include ADD, MODIFY, RENAME, and DROP.",
+    "ADD introduces a supported subcomponent, while MODIFY changes its existing configuration.",
+    "RENAME updates a subcomponent's name when the component supports that operation.",
+    "DROP removes a supported subcomponent, so check dependencies and potential impact before using it.",
+    "Review the component's current definition, apply the correct ALTER syntax, and verify execution results after the change.",
+    "That's the ALTER command. Make focused changes, respect component restrictions, and validate the outcome."
+  ]
+}

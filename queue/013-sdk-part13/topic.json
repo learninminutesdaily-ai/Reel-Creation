@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 13: Component Naming, Labels and API Names. Learn naming rules and namespace basics. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #apiname #vaultconfiguration #learninminutes",
+  "lines": [
+    "Welcome to Part 13 of the Veeva Vault MDL learning series. Let's understand component names, labels, and namespaces.",
+    "A display label is the friendly name users see in the Vault interface, while an API name identifies a component technically.",
+    "API names are important because MDL scripts and configuration references use technical component identifiers.",
+    "Choose meaningful names that clearly describe the purpose of each component.",
+    "Consistent naming conventions make configurations easier to understand, maintain, and troubleshoot.",
+    "Some Vault components use namespaces to distinguish standard platform components from custom configuration components.",
+    "When writing MDL, reference the correct component API name and namespace format supported by that component.",
+    "Avoid creating names that conflict with existing components or use unsupported naming patterns.",
+    "Before deployment, review labels, API names, references, and naming consistency across related components.",
+    "That's the foundation of MDL component naming. Clear names and correct references make configuration easier to manage."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 12: Configuration Comparison and Change Tracking. Understand source-target differences and safer deployments. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #vaultconfiguration #deployment #learninminutes",
+  "lines": [
+    "Welcome to Part 12 of the Veeva Vault MDL learning series. Today, let's explore configuration comparison and change tracking.",
+    "Configuration comparison helps administrators understand the differences between source and target Vault environments.",
+    "Vault Compare can help identify configuration changes and differences that need attention before deployment.",
+    "Configuration migration package comparison reports can provide component-level details about configuration differences.",
+    "Deployment actions may indicate whether a component needs to be added, updated, or left unchanged.",
+    "Upsert is a deployment action used in supported migration scenarios, but its behavior depends on the component or data step involved.",
+    "Change tracking helps teams understand what was modified and why those changes are being moved between environments.",
+    "Controlled deployment practices help prevent accidental overwrites and unexpected configuration changes.",
+    "After deployment, compare the environments again and verify that the required configuration changes are present.",
+    "That's configuration comparison and change tracking. Review differences carefully and verify every important deployment."
+  ]
+}

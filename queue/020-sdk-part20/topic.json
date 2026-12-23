@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault MDL Part 20: Conditional MDL Operations and Logical Operators. Learn IF EXISTS and IF NOT EXISTS. Follow LEARN IN MINUTES DAILY. #veevavault #mdl #mdlscripts #automation #learninminutes",
+  "lines": [
+    "Welcome to Part 20 of the Veeva Vault MDL learning series. Today, let's explore conditional configuration operations.",
+    "MDL provides logical operators that help control how supported configuration commands are applied.",
+    "IF EXISTS allows a supported command such as ALTER to proceed only when the specified component exists.",
+    "This helps avoid attempting an alteration on a component that is not present in the Vault.",
+    "IF NOT EXISTS can be used with supported RECREATE operations to apply a command only when the component is missing.",
+    "RECREATE itself can create a component when missing or update an existing component, so understand the difference between these approaches.",
+    "These MDL operators are command-level conditions and should not be confused with general programming-language IF statements.",
+    "Conditional operations do not automatically resolve every dependency or guarantee that a configuration is valid.",
+    "Review the component references and command syntax, then execute the script and inspect the results.",
+    "That's conditional MDL operations. Use supported logical operators to make configuration scripts more controlled and reliable."
+  ]
+}

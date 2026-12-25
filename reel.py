@@ -35,6 +35,15 @@ def music(n, sr):
     fade = np.minimum(1, t) * np.minimum(1, (t[-1] - t) / 2)
     return m * fade / max(np.abs(m).max(), 1e-9)
 
+def layout(caption):
+    """Put each sentence and the hashtag block on separate lines."""
+    if "\n" in caption:  # already formatted by hand
+        return caption
+    text, *tags = caption.split(" #")
+    text = re.sub(r"(?<=[.!?]) +", "\n\n", text.strip())
+    if tags:
+        text += "\n\n" + " ".join("#" + tag for tag in tags)
+    return text
 
 def build(topic):
     meta = json.loads((topic / "topic.json").read_text(encoding="utf-8"))
@@ -74,7 +83,8 @@ def build(topic):
 "-maxrate", "8M", "-bufsize", "16M", "-ac", "2", "-use_editlist", "0", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
                     "-shortest", str(video)], check=True)
-    return video, meta["caption"]
+print(layout(meta["caption"]))
+    return video, layout(meta["caption"])
 
 
 def call(method, url, **kw):

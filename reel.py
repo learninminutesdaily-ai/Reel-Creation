@@ -83,7 +83,7 @@ def build(topic):
 "-maxrate", "8M", "-bufsize", "16M", "-ac", "2", "-use_editlist", "0", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
                     "-shortest", str(video)], check=True)
-       print(layout(meta["caption"]))
+print(layout(meta["caption"]))
     return video, layout(meta["caption"])
 
 
